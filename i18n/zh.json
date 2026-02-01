@@ -1,0 +1,107 @@
+{
+    "nav_home": "首页",
+    "nav_marketing": "产品介绍",
+    "nav_support": "支持",
+    "nav_privacy": "隐私政策",
+
+    "home_title": "您的联系人。尽在掌控。",
+    "home_subtitle": "专业的本地联系人管理工具。导入、清理和整理——没有一字节数据会上传到云端。",
+    "home_features_title": "专业人士的选择",
+    "home_feature_1_title": "本地智能处理",
+    "home_feature_1_text": "数据永不离开您的设备。我们的本地引擎可在毫秒间处理数千个联系人，确保完全隐私。",
+    "home_feature_2_title": "精准清理",
+    "home_feature_2_text": "自动检测重复项并智能合并。标准化格式并清除“垃圾”数据。",
+    "home_feature_3_title": "广泛兼容性",
+    "home_feature_3_text": "在 Outlook、Gmail、iCloud 和 CSV/VCF 格式间无缝导入和导出。无供应商锁定。",
+    "home_cta_title": "今天就恢复秩序",
+    "home_cta_text": "加入成千上万已重新掌控其通讯录的用户行列。",
+    "home_cta_button": "下载 iOS 版",
+
+    "marketing_title": "专业。私密。完美。",
+    "marketing_text": "VCFCard 改变了您管理职业人脉的方式。没有云，没有订阅——只有一个尊重您隐私的强大工具。",
+    "marketing_benefit_1_title": "数据零泄露",
+    "marketing_benefit_1_text": "您的联系人是最宝贵的资产。VCFCard 在您的设备本地处理一切。我们不需要您的数据，并确保任何其他方也无法获取。",
+    "marketing_benefit_2_title": "秩序取代混乱",
+    "marketing_benefit_2_text": "重复项、格式错误和“幽灵”联系人将消失无踪。我们的智能引擎能即时清理您的通讯录，将数字混乱转变为专业数据库。",
+    "marketing_benefit_3_title": "为人而生",
+    "marketing_benefit_3_text": "我们摒弃了复杂的菜单和隐藏设置。VCFCard 提供平静、专注的界面，让工作只需数秒而非数分钟即可完成。",
+    "marketing_cta_title": "您的人脉值得拥有更好的",
+    "marketing_cta_text": "加入成千上万信赖 VCFCard 管理其通讯录的专业人士行列。",
+    "marketing_cta_button": "开始使用",
+
+    "support_title": "支持服务",
+    "support_intro": "我们随时为您提供帮助。无论您是刚刚开始使用本应用，还是遇到了特定问题，您都可以在这里找到答案——或直接联系我们的团队。",
+
+    "support_faq_title": "常见问题",
+
+    "support_faq_1_q": "如何从文件导入联系人？",
+    "support_faq_1_a": "打开 VCFCard 并点击导入按钮。从您的设备选择 VCF 或 CSV 文件。您将在导入前看到联系人预览。检查、编辑并确认，即可将其添加到通讯录。",
+
+    "support_faq_2_q": "我可以撤销导入吗？",
+    "support_faq_2_a": "可以。导入后，VCFCard 会在短时间内显示撤销横幅。点击它即可撤销导入并删除所有已添加的联系人。之后，请使用您设备的联系人历史记录或手动删除。",
+
+    "support_faq_3_q": "如何查找并合并重复的联系人？",
+    "support_faq_3_a": "转到“优化”选项卡。VCFCard 将扫描重复项并建议合并它们。检查每个匹配项，选择从每个联系人中保留哪些字段，然后确认。应用将在每一步为您提供指导。",
+
+    "support_faq_4_q": "“清理字段”功能有什么作用？",
+    "support_faq_4_a": "“清理字段”功能会删除空字段、纠正格式错误，并标准化电话号码和电子邮件地址。这有助于保持联系人组织有序，且不会丢失信息。",
+
+    "support_faq_5_q": "我的数据安全吗？存储在哪里？",
+    "support_faq_5_a": "所有处理均在您的设备上进行。您的联系人永远不会离开您的手机或平板电脑。不会上传到我们的服务器，也不会与第三方共享。您设备的内置安全功能保护着您的数据。",
+
+    "support_faq_6_q": "我可以导出我的联系人吗？",
+    "support_faq_6_a": "可以。VCFCard 允许您将清理并整理好的联系人以 VCF 格式导出。您可以随时保存备份并完全掌控您的数据。",
+
+    "support_faq_7_q": "VCFCard 支持哪些文件格式？",
+    "support_faq_7_a": "VCFCard 支持 VCF (vCard) 和 CSV 格式。VCF 是通用的联系人标准；CSV 适用于来自 Google、Outlook 和大多数联系人应用的数据。",
+
+    "support_faq_8_q": "为什么导入后有些字段显示为空或很奇怪？",
+    "support_faq_8_a": "不同来源（Gmail、Outlook、iPhone、Android）对联系人数据的格式化方式不同。预览会准确显示您将获得的内容。使用“清理字段”功能来纠正格式，或在详细视图中手动编辑字段。",
+
+    "support_faq_9_q": "我可以在多个设备上使用 VCFCard 吗？",
+    "support_faq_9_a": "可以。每个设备独立工作。从一个设备导出，然后导入到另一个设备。由于所有操作都在本地进行，您可以完全控制何时以及如何在设备间同步数据。",
+
+    "support_faq_10_q": "我发现了错误或有一个功能建议",
+    "support_faq_10_a": "我们很乐意倾听。请写信告诉我们问题的细节或您的想法。请注明您使用的设备型号和 iOS/Android 版本。我们会阅读每一封邮件。",
+
+    "support_contact_title": "没找到您想要的？",
+    "support_contact_subtitle": "我们随时为您提供帮助。直接联系我们：",
+    "support_contact_email": "电子邮件：greatlovefgy@gmail.com",
+    "support_contact_response": "我们通常会在 24 小时内回复。",
+
+    "support_tips_title": "实用提示",
+    "support_tips_1": "在导入大型文件之前，请备份您的联系人，以防万一。",
+    "support_tips_2": "在确认之前，使用预览屏幕检查和调整导入内容。",
+    "support_tips_3": "定期运行“清理字段”功能，以保持联系人整洁有序。",
+    "support_tips_4": "在进行重大更改后导出联系人，以保留外部备份。",
+
+    "privacy_title": "隐私政策",
+    "privacy_intro": "在 VCFCard，您的隐私不是一项功能，而是我们方法的基石。我们相信您的联系人数据是神圣的。正因如此，所有处理都在您的设备本地进行，而不是在远程服务器上。",
+
+    "privacy_section_1_title": "我们收集哪些数据",
+    "privacy_section_1_text": "VCFCard 在您的设备本地处理联系人文件。我们不会收集、存储您的个人数据或将其传输到我们的服务器。我们处理的唯一信息是：联系人姓名、电话号码、电子邮件地址和其他标准 vCard 字段（在导入过程中临时处理）。这些数据仅存在于您的设备上，由您掌控。",
+
+    "privacy_section_2_title": "我们如何使用您的数据",
+    "privacy_section_2_text": "您的数据仅用于您在应用程序中请求的功能：导入联系人、清理重复字段、合并重复条目以及组织通讯录。我们不会将您的数据用于分析、广告、机器学习或任何其他目的。您的数据永远不会离开您的设备。",
+
+    "privacy_section_3_title": "数据安全",
+    "privacy_section_3_text": "由于所有处理都在本地进行，您的数据受到您设备内置安全功能的保护。我们建议您：定期更新操作系统和安全补丁，为设备解锁使用强密码，在设备设置中检查应用权限。iOS 或 Android 的内置安全功能是您的主要防线。",
+
+    "privacy_section_4_title": "第三方服务",
+    "privacy_section_4_text": "VCFCard 不与任何第三方分析服务、广告网络或云存储集成。我们不会与任何人共享您的联系人数据。如果将来我们添加任何可选的云功能，我们会明确标示并征求您的明确同意。",
+
+    "privacy_section_5_title": "您的权利",
+    "privacy_section_5_text": "您对自己的数据拥有完全的控制权。您可以随时删除联系人，将数据导出为标准 vCard 格式，或完全删除应用程序——所有相关数据都将从您的设备中删除。我们不会保留您联系人的备份或日志。",
+
+    "privacy_section_6_title": "儿童隐私",
+    "privacy_section_6_text": "VCFCard 不适合 13 岁以下的儿童使用。我们不会有意收集儿童的数据。如果您是家长并认为您的孩子使用了 VCFCard，请与我们联系，我们将协助您处理此情况。",
+
+    "privacy_section_7_title": "政策变更",
+    "privacy_section_7_text": "我们可能会不时更新本隐私政策，以反映我们的实践或法律要求的变化。对于重大变更，我们将通知您，并在法律要求时征求您的同意。在更新后继续使用 VCFCard 即表示您接受新政策。",
+
+    "privacy_section_8_title": "联系我们",
+    "privacy_section_8_subtitle": "对您的隐私或本政策有疑问？",
+    "privacy_section_8_text": "请写信至：greatlovefgy@gmail.com 我们承诺快速、透明地解决任何与隐私相关的问题。",
+
+    "privacy_effective_date": "最后更新：2025年1月"
+}

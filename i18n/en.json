@@ -1,0 +1,107 @@
+{
+    "nav_home": "Home",
+    "nav_marketing": "Marketing",
+    "nav_support": "Support",
+    "nav_privacy": "Privacy",
+  
+    "home_title": "Your Contacts. Mastered.",
+    "home_subtitle": "The professional-grade tool for local contact management. Import, clean, and organize without sending a single byte to the cloud.",
+    "home_features_title": "Why Professionals Choose VCFCard",
+    "home_feature_1_title": "Local Intelligence",
+    "home_feature_1_text": "Your data never leaves your device. Our local-first engine processes thousands of contacts in milliseconds, ensuring absolute privacy.",
+    "home_feature_2_title": "Precision Cleaning",
+    "home_feature_2_text": "Automatically detect and resolve duplicates with heuristic matching. Standardize formats and remove ghost data instantly.",
+    "home_feature_3_title": "Universal Compatibility",
+    "home_feature_3_text": "Seamlessly import/export between Outlook, Gmail, iCloud, and standard CSV/VCF formats. No lock-in, ever.",
+    "home_cta_title": "Start Organizing Today",
+    "home_cta_text": "Join thousands of users who have reclaimed their address books.",
+    "home_cta_button": "Download for iOS",
+
+    "marketing_title": "Professional. Private. Perfect.",
+    "marketing_text": "VCFCard transforms how you manage your professional network. No clouds, no subscriptions, just a powerful tool that respects your privacy.",
+    "marketing_benefit_1_title": "Zero Data Leakage",
+    "marketing_benefit_1_text": "Your contacts are your most valuable asset. VCFCard processes everything locally on your device. We don't want your data, and we ensure no one else gets it either.",
+    "marketing_benefit_2_title": "Chaos, Organized",
+    "marketing_benefit_2_text": "Duplicates, formatting errors, and ghost contacts vanish. Our intelligent engine cleans your address book instantly, turning digital clutter into a professional database.",
+    "marketing_benefit_3_title": "Designed for Humans",
+    "marketing_benefit_3_text": "We rejected complex menus and hidden settings. VCFCard offers a calm, focused interface that lets you do your work in seconds, not minutes.",
+    "marketing_cta_title": "Your Network Deserves Better",
+    "marketing_cta_text": "Join thousands of professionals who trust VCFCard with their address books.",
+    "marketing_cta_button": "Get Started",
+  
+    "support_title": "Support",
+    "support_intro": "We're here to help. Whether you're just getting started or facing a specific issue, you'll find answers here—or direct access to our team.",
+
+    "support_faq_title": "Frequently Asked Questions",
+
+    "support_faq_1_q": "How do I import contacts from a file?",
+    "support_faq_1_a": "Open VCFCard and tap the import button. Select your VCF or CSV file from your device. You'll see a preview of contacts before importing. Review, adjust, and confirm to add them to your address book.",
+
+    "support_faq_2_q": "Can I undo an import?",
+    "support_faq_2_a": "Yes. VCFCard shows an undo banner after import for a short time. Tap it to reverse the import and remove all added contacts. After that, use your device's contact history or manually delete them.",
+
+    "support_faq_3_q": "How do I find and merge duplicate contacts?",
+    "support_faq_3_a": "Go to the Optimization tab. VCFCard scans for duplicates and suggests merges. Review each match, select which fields to keep from each contact, and confirm. The app guides you through every step.",
+
+    "support_faq_4_q": "What does 'Clean Fields' do?",
+    "support_faq_4_a": "Clean Fields removes empty fields, fixes formatting inconsistencies, and standardizes phone numbers and emails. It helps keep your contacts organized without losing any information.",
+
+    "support_faq_5_q": "Is my data safe? Where is it stored?",
+    "support_faq_5_a": "All processing happens on your device. Your contacts never leave your phone or tablet. Nothing is uploaded to our servers or shared with third parties. Your device's built-in security protects your data.",
+
+    "support_faq_6_q": "Can I export my contacts?",
+    "support_faq_6_a": "Yes. VCFCard lets you export cleaned and organized contacts back to VCF format. You maintain a backup and full control over your data at all times.",
+
+    "support_faq_7_q": "What file formats does VCFCard support?",
+    "support_faq_7_a": "VCFCard supports VCF (vCard) and CSV formats. VCF is the universal contact standard; CSV works for contacts from Google, Outlook, and most contact apps.",
+
+    "support_faq_8_q": "Why do some fields look empty or unusual after import?",
+    "support_faq_8_a": "Different sources (Gmail, Outlook, iPhone, Android) format contact data differently. The preview shows exactly what you'll get. Use Clean Fields to fix formatting, or adjust fields manually in the detail view.",
+
+    "support_faq_9_q": "Can I use VCFCard on multiple devices?",
+    "support_faq_9_a": "Yes. Each device works independently. Export from one device and import on another. Since everything is local, you control when and how data syncs between devices.",
+
+    "support_faq_10_q": "I found a bug or have a feature request",
+    "support_faq_10_a": "We'd love to hear about it. Email us with details about the issue or your idea. Include which device and iOS/Android version you're using. We read every message.",
+
+    "support_contact_title": "Can't Find What You're Looking For?",
+    "support_contact_subtitle": "We're here to help. Reach out directly:",
+    "support_contact_email": "Email: greatlovefgy@gmail.com",
+    "support_contact_response": "We typically respond within 24 hours.",
+
+    "support_tips_title": "Quick Tips",
+    "support_tips_1": "Back up your contacts before importing large files, just in case.",
+    "support_tips_2": "Use the preview screen to review and adjust imports before confirming.",
+    "support_tips_3": "Run Clean Fields regularly to keep your contacts fresh and organized.",
+    "support_tips_4": "Export your contacts after major changes to maintain an external backup.",
+  
+    "privacy_title": "Privacy Policy",
+    "privacy_intro": "At VCFCard, your privacy is not a feature—it's our foundation. We believe your contact data is sacred. This is why all processing happens on your device, not on distant servers.",
+
+    "privacy_section_1_title": "What Data We Collect",
+    "privacy_section_1_text": "VCFCard processes contact files locally on your device. We do not collect, store, or transmit your personal data to our servers. The only information we may process is:  Contact names, phone numbers, emails, and other standard vCard fields (temporarily, during import). This data exists solely on your device, in your control.",
+
+    "privacy_section_2_title": "How We Use Your Data",
+    "privacy_section_2_text": "Your data is used exclusively for the features you request within the app: importing contacts, cleaning duplicate fields, merging duplicate records, and organizing your address book. We do not use your data for analytics, advertising, machine learning, or any other purpose. Your data never leaves your device.",
+
+    "privacy_section_3_title": "Data Security",
+    "privacy_section_3_text": "Because all processing is local, your data benefits from the security of your device. We recommend: keeping your device updated with the latest OS and security patches, using a strong device passcode, and reviewing app permissions in your device settings. Your iOS or Android device's built-in security is your primary defense.",
+
+    "privacy_section_4_title": "Third-Party Services",
+    "privacy_section_4_text": "VCFCard does not integrate with third-party analytics, advertising networks, or cloud storage services. We do not share your contact data with anyone. If we ever integrate optional cloud features in the future, we will clearly disclose them and ask for your explicit consent.",
+
+    "privacy_section_5_title": "Your Rights",
+    "privacy_section_5_text": "You have complete control over your data. You can delete contacts at any time, export your data in standard vCard format, or uninstall the app entirely—and all data is removed from your device. We do not retain backups or logs of your contacts.",
+
+    "privacy_section_6_title": "Children's Privacy",
+    "privacy_section_6_text": "VCFCard is not intended for children under 13. We do not knowingly collect data from children. If you are a parent and believe your child has used VCFCard, please contact us, and we can help you manage the situation.",
+
+    "privacy_section_7_title": "Changes to This Policy",
+    "privacy_section_7_text": "We may update this Privacy Policy occasionally to reflect changes in our practices or legal requirements. We will notify you of material changes and ask for your consent if required by law. Your continued use of VCFCard after updates constitutes acceptance of the new policy.",
+
+    "privacy_section_8_title": "Contact Us",
+    "privacy_section_8_subtitle": "Questions about your privacy or this policy?",
+    "privacy_section_8_text": "Email us at: greatlovefgy@gmail.com We are committed to resolving any privacy concerns promptly and transparently.",
+
+    "privacy_effective_date": "Last updated: January 2025"
+  }
